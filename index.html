@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Medicine Dispenser</title>
+    <button onclick="toggleDarkMode()">
+🌙 Dark Mode
+</button>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💊 Smart Medicine Dispenser</h1>
+    <p>Never miss your medicine again !</p>
+    <input type="text" id="medicine" placeholder="Medicine Name">
+
+    <input type="time" id="time">
+     <button onclick="clearAllMedicines()">
+🗑️ Clear All
+</button>
+    <button onclick="addMedicine()">Add Medicine</button>
+    <h3>⏰ Next Medicine Due:</h3>
+<p id="nextMedicine">No medicines scheduled</p>
+     <button onclick="alarm.play()">Test Alarm</button>
+    <h2>Medicine List</h2>
+    <h2>📜 Medicine History</h2>
+<ul id="historyList"></ul>
+    <ul id="list"></ul>
+
+    <div class="stats">
+        <h3>Total Medicines: <span id="total">0</span></h3>
+        <h3>Taken: <span id="taken">0</span></h3>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
